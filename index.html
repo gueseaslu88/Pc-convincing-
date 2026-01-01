@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <title>എന്റെ ഭാവി കമ്പ്യൂട്ടർ</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            background: radial-gradient(circle at center, #1b2735 0%, #090a0f 100%);
+            overflow-x: hidden;
+        }
+
+        /* Cosmic Animation */
+        .stars {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+            animation: moveStars 100s linear infinite;
+        }
+        @keyframes moveStars {
+            from { background-position: 0 0; }
+            to { background-position: 10000px 5000px; }
+        }
+
+        .container { max-width: 900px; margin: auto; padding: 20px; text-align: center; }
+        h1 { color: #00d2ff; }
+        .part-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px;
+            display: inline-block;
+            width: 250px;
+            transition: transform 0.3s, background 0.3s;
+            cursor: pointer;
+            border: 1px solid rgba(0, 210, 255, 0.3);
+        }
+        .part-card:hover {
+            transform: scale(1.1);
+            background: rgba(0, 210, 255, 0.2);
+        }
+        img { width: 100%; border-radius: 10px; }
+        .price { font-weight: bold; color: #00ff88; font-size: 1.2em; }
+        .skills { background: rgba(0,0,0,0.5); padding: 30px; border-radius: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <h1>എന്റെ സ്വപ്ന കമ്പ്യൂട്ടർ 🚀</h1>
+        <p>സാങ്കേതികവിദ്യ പഠിക്കാനും വളരാനും സഹായിക്കുന്ന എന്റെ പുതിയ കൂട്ടുകാരൻ.</p>
+
+        <div class="part-card">
+            <img src="https://m.media-amazon.com/images/I/616VM20+AzL.jpg" alt="CPU">
+            <h3>AMD Ryzen 5 5600X</h3>
+            <p>കമ്പ്യൂട്ടറിന്റെ വേഗത നിയന്ത്രിക്കുന്ന മുഖ്യ ഭാഗം.</p>
+            <p class="price">₹11,500</p>
+        </div>
+
+        <div class="part-card">
+            <img src="https://m.media-amazon.com/images/I/71Yl9989uKL._SL1500_.jpg" alt="GPU">
+            <h3>RTX 3050 8GB</h3>
+            <p>വീഡിയോ എഡിറ്റിംഗിനും ഗ്രാഫിക്സിനും അത്യാവശ്യം.</p>
+            <p class="price">₹10,500 (Used)</p>
+        </div>
+
+        <div class="part-card">
+            <img src="https://m.media-amazon.com/images/I/718VvV8iVfL._SL1500_.jpg" alt="Cooler">
+            <h3>Cooler Master</h3>
+            <p>തണുപ്പ് നിലനിർത്താൻ സഹായിക്കുന്നു.</p>
+            <p class="price">₹2,000</p>
+        </div>
+
+        <div class="skills">
+            <h2>ഇത് വെറും വിനോദത്തിനല്ല!</h2>
+            <p>✅ <b>കോഡിംഗ്:</b> ലോകം മുഴുവൻ നിയന്ത്രിക്കുന്ന സോഫ്റ്റ്‌വെയറുകൾ നിർമ്മിക്കാൻ പഠിക്കാം.</p>
+            <p>✅ <b>ഡിജിറ്റൽ ആർട്ട്:</b> ഡിസൈനിംഗ് മേഖലയിൽ വലിയ അവസരങ്ങൾ കണ്ടെത്താം.</p>
+            <p>✅ <b>ആത്മവിശ്വാസം:</b> പ്രശ്നപരിഹാര ശേഷിയും സാങ്കേതിക ജ്ഞാനവും വർദ്ധിക്കുന്നു.</p>
+        </div>
+    </div>
+</body>
+  </html>
